@@ -4,7 +4,7 @@
 
 **A complete AI creative studio for Windows. Images, video, logos, ads and product photography, running on your own computer.**
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Installer-2ea44f?style=for-the-badge)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.2.exe)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Installer-2ea44f?style=for-the-badge)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.3.exe)
 &nbsp;
 [![Latest release](https://img.shields.io/github/v/release/KadenBordeaux/open-higgsfield-ai?style=for-the-badge&label=Version)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest)
 
@@ -88,7 +88,7 @@ The app checks for new versions on its own. When an update is available, a bar u
 
 ## Installation
 
-1. Download **[Open Higgsfield AI Setup 1.0.2.exe](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.2.exe)**.
+1. Download **[Open Higgsfield AI Setup 1.0.3.exe](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.3.exe)**.
 2. Run the installer and follow the steps.
 3. Open the app. The setup screen guides you through connecting local AI or choosing cloud mode.
 
