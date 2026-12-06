@@ -4,7 +4,7 @@
 
 **A complete AI creative studio for Windows. Images, video, logos, ads and product photography, running on your own computer.**
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Installer-2ea44f?style=for-the-badge)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.1.exe)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Installer-2ea44f?style=for-the-badge)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.2.exe)
 &nbsp;
 [![Latest release](https://img.shields.io/github/v/release/KadenBordeaux/open-higgsfield-ai?style=for-the-badge&label=Version)](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest)
 
@@ -78,13 +78,17 @@ Upload a single photo of a product. The app cuts it out, places it in profession
 | **AI Influencer** | Consistent virtual personalities |
 | **Assist** | A built-in AI assistant that helps you plan and write prompts |
 
+## Updates
+
+The app checks for new versions on its own. When an update is available, a bar under the menu offers to download and install it, and the app reopens on the new version.
+
 ## Privacy
 
 **Incognito mode** keeps a session completely private. While it is on, nothing you create is saved to your history or shown in Explore, and any photo you delete is permanently erased from your disk.
 
 ## Installation
 
-1. Download **[Open Higgsfield AI Setup 1.0.1.exe](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.1.exe)**.
+1. Download **[Open Higgsfield AI Setup 1.0.2.exe](https://github.com/KadenBordeaux/open-higgsfield-ai/releases/latest/download/Open.Higgsfield.AI.Setup.1.0.2.exe)**.
 2. Run the installer and follow the steps.
 3. Open the app. The setup screen guides you through connecting local AI or choosing cloud mode.
 
